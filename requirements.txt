@@ -1,0 +1,14 @@
+# Streamlit Cloud Optimized Requirements
+streamlit
+# Use tensorflow-cpu for deployment to fit in memory (Standard TF is fine too)
+tensorflow-cpu
+numpy<2.0.0
+librosa
+scikit-learn
+joblib
+soundfile
+scipy
+matplotlib
+seaborn
+tqdm
+# audio-recorder-streamlit (optional, keep if used)
